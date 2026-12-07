@@ -54,7 +54,7 @@
   },
   "dependencies": {
     "@google-cloud/bigquery-storage": "^6.3.0",
-    "isbot": "^5.2.4",
+    "isbot": "^5.2.5",
     "web-vitals": "^6.2.3"
   },
   "peerDependencies": {
@@ -75,10 +75,10 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "happy-dom": "^21.0.4",
-    "next": "^16.4.6",
+    "next": "^16.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.8",
     "typescript": "6.0.3",
     "vitest": "^5.1.2"
   }
