@@ -23,8 +23,6 @@
 - [ ] **Brand the README, social image and demo app**: use the wordmark and violet there too. Why: the visual style work only covered the dashboard. (me)
 - [ ] **Move the ingest writer to OIDC**: replace `ANALYTICS_GCP_CREDENTIALS` in the ingest path. Why: it is the last service account key in use. (claude)
 - [ ] **Back to TypeScript 7**: leave 6.0 when `typescript-eslint` supports it. Why: the repo stays on 6.0 only because of that gap. (claude)
-- [ ] **Node 26 LTS for the apps**: upgrade when Vercel supports it. Why: from the dashboard spec follow-ups. (claude)
-- [ ] **Remove the zod override**: drop the root `overrides` entry once `@vercel/cli-config` allows zod 4.6.6 or newer. Why: it pins 4.1.11 today, and the override only exists for the audit fix. (claude)
 - [ ] **Cap `PREV_END` at `prev_to_ts`**: fixes `npm run e2e:record` changing old fixtures, because live demo events after the fixed today count as "prev". Why: e2e only, but it changes all SQL, so it needs a full re-record. (claude)
 - [ ] **E2E recording minors**: a refused recording doesn't fail `e2e:record`, a failed recording leaves the fixtures deleted (`git restore` fixes it), demo-b empty states are only partly tested, and the per-user quota flag accepts fractions. Why: open from the 2026-10-19 final review. (claude)
 - [ ] **Weekly digest, and alerts for the other apps**: one email with a table of apps, a falling step rate, and alert values for the apps with little traffic. Alerts for wetter-in-kalender are in the launch package. Why: the other apps have no alerts, and nothing sums up a week. (claude)
@@ -48,6 +46,8 @@
 
 ## Done
 
+- [x] **Node 26 LTS for the dashboard**: `apps/dashboard` builds and runs on Node 26 (`engines.node` 26.x), and the GitHub Actions jobs use Node 26. The published package still allows Node 22 and up.
+- [x] **Remove the zod override**: `@vercel/cli-config` 0.4.0 (through `@vercel/oidc` 5) asks for zod 4.6.6 or newer itself.
 - [x] **Turn the alerts on**: Cloud Scheduler starts the job every 15 minutes, see the decision of 2026-11-01 in [DECISIONS](DECISIONS.md).
 - [x] **Exclude own traffic and harden the ingest route**: released in 0.2.0, [spec](superpowers/specs/2026-10-12-rt-analytics-0.2.0-design.md).
 - [x] **Fresh start of wetter-in-kalender data**: rows from before the cutoff deleted, first row in the table is now from 2026-10-13.

@@ -23,7 +23,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@google-cloud/bigquery": "^9.6.1",
-    "@types/node": "^22.20.7",
+    "@types/node": "^26.6.11",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-react-hooks": "^7.1.1",
@@ -33,10 +33,5 @@
     "typescript": "6.0.3",
     "typescript-eslint": "^8.74.0",
     "vitest": "^5.1.2"
-  },
-  "overrides": {
-    "@vercel/cli-config": {
-      "zod": "^4.6.7"
-    }
   }
 }
